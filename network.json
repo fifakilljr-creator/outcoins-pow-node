@@ -1,0 +1,22 @@
+{
+  "name": "OUTCOINS",
+  "symbol": "OUT-POW",
+  "network": "OUTCOINS-POW-1",
+  "status": "experimental",
+  "type": "native",
+  "decimals": 8,
+  "capUnits": 21000000,
+  "initialRewardAtoms": 5000000000,
+  "halving": 210000,
+  "maturity": 100,
+  "intervalSeconds": 600,
+  "retarget": 2016,
+  "genesis": "082b53e2f8d7dd3000735f2393eeff628d48a2522da75c6f34392a7b2b2bbfea",
+  "block1": "000003a262391f30699673806201938c88b25ac9b6f73311919055674ae46384",
+  "address": "Ed25519 raw public key, lowercase hex",
+  "explorer": "https://outcoins.bstudiocorp.site/pow/",
+  "api": "https://outcoins.bstudiocorp.site/pow",
+  "docs": "https://outcoins.bstudiocorp.site/integration.html",
+  "source": "https://outcoins.bstudiocorp.site/pow/outcoins.zip",
+  "market": null
+}

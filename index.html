@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OUTCOINS · Réseau miné</title>
+<style>*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:4vw;background:#091622;color:#ecf6ff;font:16px/1.5 system-ui}a,b{color:#67e7c9}a{text-decoration:none}header,.stats{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}h1{font-size:clamp(34px,6vw,66px);letter-spacing:-.05em;line-height:1.04;margin-bottom:12px}p,small{color:#b4cad8}section,article{background:#102436;border:1px solid #264259;border-radius:16px;padding:20px;margin-top:18px}article{flex:1;min-width:170px}strong{font-size:28px;display:block}code,pre{color:#97f2d8;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:16px;background:#071520;border-radius:10px}table{width:100%;text-align:left}td,th{padding:10px 6px;border-bottom:1px solid #294258}button,.cta{cursor:pointer;background:#67e7c9;color:#092332;padding:12px 16px;font-weight:bold;border:0;border-radius:9px;display:inline-block}input{width:min(100%,640px);padding:12px;background:#0a1a28;color:white;border:1px solid #547485;border-radius:8px}#recent{overflow:auto}#state{color:#ffdc94}</style>
+<header><a href="/">← OUTCOINS</a><span id="state">Connexion…</span></header>
+<h1>Réseau miné OUTCOINS</h1>
+<p>Chaîne publique expérimentale · OUT-POW · Unités distinctes du solde OUT de l’application. Aucun taux de change garanti. Le réseau démarre avec peu de puissance de calcul et reste vulnérable aux réorganisations.</p>
+<div class="stats"><article>Hauteur<strong id="height">—</strong></article><article>Émission totale<strong id="supply">—</strong></article><article>Prochaine récompense<strong id="reward">—</strong></article><article>En attente<strong id="pending">—</strong></article></div>
+<section><b>Sommet de la chaîne</b><pre id="tip">—</pre><div id="recent"></div></section>
+<section><h2>Consulter une adresse</h2><form><input required pattern="[a-f0-9]{64}" placeholder="Clé publique de 64 caractères hexadécimaux" aria-label="Adresse publique"> <button>Consulter</button></form><p id="balance">Ne saisis jamais de clé privée.</p></section>
+<section><h2>Miner depuis Windows</h2><p>Installe Node.js 24 et extrais l’archive. Ouvre PowerShell dans le dossier extrait. Crée un portefeuille une seule fois puis lance le mineur. Ctrl+C l’arrête. Le calcul consomme de l’électricité. Aucune opération de minage dans cette page.</p>
+<a class="cta" href="./outcoins.zip">Télécharger le nœud et le mineur</a>
+<pre>node cli.mjs create
+node cli.mjs mine</pre>
+<p>Conserve le fichier outcoins-wallet.dpapi sur le profil Windows d’origine. Sa perte ou celle du profil peut rendre les fonds irrécupérables. Ne le partage jamais. Les récompenses deviennent dépensables après 100 blocs. Vérifie le destinataire avant tout envoi.</p>
+<pre>node cli.mjs address
+node cli.mjs balance
+node cli.mjs verify
+node cli.mjs send ADRESSE_PUBLIQUE 0.01</pre>
+<a href="./status">État JSON</a> · <a href="./pool">Transactions en attente</a></section><script src="./client.js"></script></html>
